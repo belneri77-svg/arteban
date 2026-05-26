@@ -26,6 +26,7 @@
 
 .discount-roulette-rules span,
 .discount-roulette-top span {
+  gap: 0.25rem;
   display: inline-flex;
   align-items: center;
   min-height: 2.35rem;
@@ -142,6 +143,10 @@
   border: 1px dashed rgba(210, 160, 79, 0.72);
   border-radius: 0.5rem;
   font-weight: 900;
+}
+
+.discount-result [hidden] {
+  display: none !important;
 }
 
 .discount-list {
